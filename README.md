@@ -68,3 +68,32 @@ Use the [included lab](./lab.md) for this week to apply the concepts you've lear
 - [Web Applications and Command-Line tools for Data Engineering](https://www.coursera.org/learn/web-app-command-line-tools-for-data-engineering-duke)
 - [Python and Pandas for Data Engineering](https://www.coursera.org/learn/python-and-pandas-for-data-engineering-duke)
 - [Scripting with Python and SQL for Data Engineering](https://www.coursera.org/learn/scripting-with-python-sql-for-data-engineering-duke)
+
+## About this example
+
+The `src/main.rs` file in this repository contains a minimal Rust program. The `main` function prints the message:
+
+```
+I am excited to learn Rust!
+```
+
+You can compile and run it directly with `rustc`:
+
+```bash
+rustc src/main.rs
+./main
+```
+
+Or run it via `cargo` if you prefer the workspace layout:
+
+```bash
+cargo run
+```
+
+## What I like about Copilot
+
+- **Faster prototyping:** Copilot helps write small programs and examples quickly.
+- **Helpful completions:** It suggests idiomatic Rust patterns and common boilerplate.
+- **Learning aid:** Suggestions often include references or examples that help understand new APIs.
+- **Documentation hints:** It can generate or suggest doc comments and usage examples.
+
